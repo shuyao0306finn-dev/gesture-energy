@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+dist/
+gesture_state.json
+td_status.json
+td_build_result.json
+Backup/
